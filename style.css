@@ -1,0 +1,267 @@
+/* =====================
+   GLOBAL
+===================== */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #1f1f1f;
+}
+
+/* =====================
+   BACKGROUND
+===================== */
+.bg-gradient {
+  min-height: 100vh;
+  background: #F2C400; /* warna logo sekolah */
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =====================
+   CARD UTAMA
+===================== */
+.card {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 32px 28px;
+  box-shadow: 0 25px 50px rgba(0,0,0,.25);
+}
+
+/* =====================
+   LOGO SEKOLAH
+===================== */
+.logo-badge {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: inset 0 0 0 4px rgba(255,255,255,0.25),
+              0 8px 20px rgba(0,0,0,0.25);
+}
+
+.logo-badge img {
+  width: 70px;
+}
+
+/* =====================
+   TEXT
+===================== */
+h1 {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #1f7f3f; /* warna logo sekolah */
+}
+
+.sub {
+  margin-top: 6px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #333;
+}
+
+.info {
+  margin-top: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 800;
+  margin-top: 10px;
+  background: #1f7f3f; /* hijau logo */
+  color: #ffffff;
+  transition: 0.25s;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.btn:hover {
+  opacity: 0.92;
+  transform: scale(1.03);
+}
+
+/* BUTTON WARNING & DANGER */
+.btn.warning { background: #f0a500; color:#fff; }
+.btn.danger { background: #c0392b; color:#fff; }
+
+/* =====================
+   COPYRIGHT
+===================== */
+copyright, .copyright {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+}
+
+/* =====================
+   INPUT & ABSENSI
+===================== */
+input, .input-glass, #nama, #username, #password {
+  width: 100%;
+  padding: 18px 22px;
+  margin-top: 16px;
+
+  border-radius: 22px;
+  border: 2px solid rgba(255,255,255,0.45);
+
+  background: rgba(0,0,0,0.28);
+  backdrop-filter: blur(10px);
+
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+
+  outline: none;
+  transition: .25s;
+}
+
+input::placeholder, #nama::placeholder, #username::placeholder, #password::placeholder {
+  color: rgba(255,255,255,0.85);
+  font-weight: 700;
+}
+
+input:focus, #nama:focus, #username:focus, #password:focus {
+  background: rgba(0,0,0,0.38);
+  border-color: #fff;
+  box-shadow: 0 0 0 3px rgba(255,255,255,0.25);
+}
+
+/* =====================
+   DASHBOARD GURU
+===================== */
+.container.glass {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+/* HEADER DASHBOARD */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+  background: rgba(255,255,255,0.1);
+  padding: 12px 18px;
+  border-radius: 16px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.kelas-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  margin-top: 6px;
+
+  font-weight: 800;
+  font-size: 14px;
+
+  color: #fff;
+  background: rgba(0,0,0,0.25);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TABLE MODERN */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+thead th {
+  text-align: left;
+  padding: 16px 20px;
+  font-weight: 900;
+  letter-spacing: .5px;
+  color: rgba(255,255,255,0.9);
+}
+
+tbody tr {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(0,0,0,0.45);
+  border-radius: 18px;
+  transition: .25s;
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,0.28);
+  border-color: rgba(0,0,0,0.65);
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+tbody td {
+  padding: 18px 20px;
+  font-weight: 800;
+  color: #fff;
+}
+
+tbody tr td:first-child { border-radius: 18px 0 0 18px; }
+tbody tr td:last-child { border-radius: 0 18px 18px 0; }
+
+/* RESET & LOGOUT BUTTON */
+.btn.full {
+  margin-top: 20px;
+  font-weight: 800;
+  border-radius: 18px;
+  transition: .25s;
+}
+
+.btn.full:hover { transform: scale(1.04); }
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+  .card {
+    padding: 28px 20px;
+  }
+  tbody td {
+    padding: 14px 12px;
+  }
+}

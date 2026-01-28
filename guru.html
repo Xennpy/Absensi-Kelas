@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Guru</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient">
+
+<div class="container glass">
+  <div class="header">
+  <div>
+    <h1>DASHBOARD GURU</h1>
+    <span class="kelas-badge">Kelas XII ELIN 3</span>
+  </div>
+  <button class="btn danger" onclick="logout()">LOGOUT</button>
+</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>NAMA</th>
+        <th>TANGGAL</th>
+        <th>JAM</th>
+      </tr>
+    </thead>
+    <tbody id="tabel"></tbody>
+  </table>
+
+  <button class="btn warning full" onclick="resetData()">RESET ABSENSI</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
